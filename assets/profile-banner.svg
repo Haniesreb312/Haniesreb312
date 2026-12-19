@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" role="img" aria-labelledby="title">
+<title id="title">Hani Esreb · Software and data engineering · Vienna, Austria</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#081629"/><stop offset="1" stop-color="#103553"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#2896ed" stop-opacity="0"/><stop offset=".48" stop-color="#54efe2"/><stop offset="1" stop-color="#2aaaff"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#90cfff" stroke-opacity=".09"/></pattern>
+<style>@keyframes drift{to{stroke-dashoffset:-800}}@media(prefers-reduced-motion:no-preference){.pulse{animation:drift 9s linear infinite}}</style>
+</defs>
+<rect width="960" height="216" rx="18" fill="url(#bg)"/>
+<rect x="480" width="480" height="216" rx="18" fill="url(#grid)"/>
+<g fill="none" stroke="url(#ink)">
+<path opacity="0.90" d="M460 145 C570 145 580 40 665 103 S775 -23 861 47 T1000 56"/>
+<path opacity="0.87" d="M460 148 C570 148 580 47 665 106 S775 -16 861 51 T1000 62"/>
+<path opacity="0.85" d="M460 151 C570 151 580 54 665 109 S775 -9 861 55 T1000 68"/>
+<path opacity="0.82" d="M460 154 C570 154 580 61 665 112 S775 -2 861 59 T1000 74"/>
+<path opacity="0.79" d="M460 157 C570 157 580 68 665 115 S775 5 861 63 T1000 80"/>
+<path opacity="0.77" d="M460 160 C570 160 580 75 665 118 S775 12 861 67 T1000 86"/>
+<path opacity="0.74" d="M460 163 C570 163 580 82 665 121 S775 19 861 71 T1000 92"/>
+<path opacity="0.71" d="M460 166 C570 166 580 89 665 124 S775 26 861 75 T1000 98"/>
+<path opacity="0.68" d="M460 169 C570 169 580 96 665 127 S775 33 861 79 T1000 104"/>
+<path opacity="0.66" d="M460 172 C570 172 580 103 665 130 S775 40 861 83 T1000 110"/>
+<path opacity="0.63" d="M460 175 C570 175 580 110 665 133 S775 47 861 87 T1000 116"/>
+<path opacity="0.60" d="M460 178 C570 178 580 117 665 136 S775 54 861 91 T1000 122"/>
+<path opacity="0.58" d="M460 181 C570 181 580 124 665 139 S775 61 861 95 T1000 128"/>
+<path opacity="0.55" d="M460 184 C570 184 580 131 665 142 S775 68 861 99 T1000 134"/>
+<path opacity="0.52" d="M460 187 C570 187 580 138 665 145 S775 75 861 103 T1000 140"/>
+<path opacity="0.50" d="M460 190 C570 190 580 145 665 148 S775 82 861 107 T1000 146"/>
+<path opacity="0.47" d="M460 193 C570 193 580 152 665 151 S775 89 861 111 T1000 152"/>
+<path opacity="0.44" d="M460 196 C570 196 580 159 665 154 S775 96 861 115 T1000 158"/>
+<path opacity="0.41" d="M460 199 C570 199 580 166 665 157 S775 103 861 119 T1000 164"/>
+<path opacity="0.39" d="M460 202 C570 202 580 173 665 160 S775 110 861 123 T1000 170"/>
+<path opacity="0.36" d="M460 205 C570 205 580 180 665 163 S775 117 861 127 T1000 176"/>
+<path opacity="0.33" d="M460 208 C570 208 580 187 665 166 S775 124 861 131 T1000 182"/>
+<path opacity="0.31" d="M460 211 C570 211 580 194 665 169 S775 131 861 135 T1000 188"/>
+<path opacity="0.28" d="M460 214 C570 214 580 201 665 172 S775 138 861 139 T1000 194"/>
+<path class="pulse" stroke="#e1ffff" stroke-width="3" stroke-dasharray="34 766" d="M460 145 C570 145 580 40 665 103 S775 -23 861 47 T1000 56"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<circle cx="49" cy="47" r="5" fill="#50ecdb"/>
+<text x="66" y="52" font-size="15" font-weight="bold" letter-spacing="3" fill="#62eddf">VIENNA, AUSTRIA</text>
+<text x="41" y="122" font-size="64" font-weight="bold" letter-spacing="-2" fill="#fff">Hani Esreb</text>
+<text x="44" y="166" font-size="24" fill="#c6e2fb">Software &amp; Data Engineering</text>
+</g></svg>
