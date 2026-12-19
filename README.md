@@ -1,58 +1,70 @@
-![Hani Esreb — Software and Data Engineering in Vienna, Austria](assets/profile-banner.svg)
+# Hani Esreb
 
-[**Portfolio ↗**](https://www.haniesreb.com/)　 ·　 [LinkedIn](https://www.linkedin.com/in/hani-esreb-b76b412a4)　 ·　 [Email](mailto:haniassreb@hotmail.com)
+**Software engineering · Data engineering · Applied AI**  
+MSc Data Science @ TU Wien · Vienna, Austria
 
-I'm Hani, an MSc Data Science student at **TU Wien**. I build applications that help people explore data, from portfolio risk to Vienna’s public transport network. I’m looking for working student, internship and junior roles in Vienna.
+[Portfolio](https://www.haniesreb.com/) · [LinkedIn](https://www.linkedin.com/in/hani-esreb-b76b412a4/) · [Email](mailto:haniassreb@hotmail.com)
 
-## QuantScope
+I build practical software around data: reliable ingestion and storage, analytical services, and interfaces that make the results useful. I am currently looking for working student, internship and junior opportunities in Vienna.
 
-[**Try the live demo ↗**](https://quantscope-demo.onrender.com/) · [Source code](https://github.com/Haniesreb312/QuantScope) · [API guide](https://github.com/Haniesreb312/QuantScope/blob/main/docs/api.md) · [v0.1.0](https://github.com/Haniesreb312/QuantScope/releases/tag/v0.1.0)
+## Selected work
 
-How much do trading costs change a strategy’s performance? I built QuantScope to explore questions like this. Try running a backtest twice with different transaction costs, then compare the results against the same benchmark.
+<table>
+<tr>
+<td width="58%" valign="top">
 
-[![QuantScope dashboard showing the research overview and price chart](https://raw.githubusercontent.com/Haniesreb312/QuantScope/v0.1.0/docs/screenshots/overview.png)](https://quantscope-demo.onrender.com/)
+### QuantScope
 
-The public demo uses synthetic data and may take a moment to wake up. You can also [view the portfolio optimizer](https://github.com/Haniesreb312/QuantScope/blob/v0.1.0/docs/screenshots/portfolio.png) or [preview a Monte Carlo simulation](https://github.com/Haniesreb312/QuantScope/blob/v0.1.0/docs/screenshots/simulation.png).
+Financial research dashboard for portfolio analysis, strategy backtesting, and volatility forecasting.
+
+**Python · FastAPI · PostgreSQL · React · TypeScript · Docker**
+
+[Explore demo](https://quantscope-demo.onrender.com/) · [Repository](https://github.com/Haniesreb312/QuantScope) · [API docs](https://github.com/Haniesreb312/QuantScope/blob/main/docs/api.md)
+
+The public demo uses synthetic prices for educational research.
+
+</td>
+<td width="42%">
+
+[![QuantScope dashboard](https://raw.githubusercontent.com/Haniesreb312/QuantScope/v0.1.0/docs/screenshots/overview.png)](https://quantscope-demo.onrender.com/)
+
+</td>
+</tr>
+</table>
+
+| Project | What I worked on | Explore |
+| :--- | :--- | :--- |
+| **ViennaTransitLab** | Collaborative transport data platform; GTFS ingestion, transformation and PostgreSQL/PostGIS infrastructure. | [Repository](https://github.com/faresajeb/ViennaTransitLab) |
+| **HealthAI** | Bachelor's thesis exploring retrieval-augmented generation with Spring Boot, pgvector and a local LLM. | [Repository](https://github.com/Haniesreb312/AI--Powered-Symptom-Checker) · [Thesis](https://hdl.handle.net/2437/404358) |
+| **TerraScope** | Country explorer combining interactive maps, economic data, and multilingual summaries. | [Repository](https://github.com/Haniesreb312/TerraScope) · [Demo](https://terrascopeai.netlify.app/) |
 
 <details>
-<summary><b>How I built and tested QuantScope</b></summary>
+<summary><b>Inside QuantScope — engineering highlights</b></summary>
 
-- **Data and API** — I built a Python pipeline to validate market prices, store them in PostgreSQL and serve analytics through FastAPI.
-- **Research** — I implemented constrained portfolio optimization, walk-forward backtesting and volatility forecasting.
-- **Interface** — I built the dashboard in React and TypeScript with Plotly charts and generated API types from OpenAPI.
-- **Delivery** — I packaged the demo with Docker and configured GitHub Actions to check the frontend, Python services and PostgreSQL integration.
+- Market data ingestion, validation and PostgreSQL persistence.
+- Constrained portfolio optimization, Monte Carlo simulation and walk-forward backtesting.
+- REST API with typed frontend integration, interactive charts and automated testing.
+- Containerized demonstration environment and GitHub Actions CI.
 
-[Engineering notes](https://github.com/Haniesreb312/QuantScope/blob/main/docs/engineering-notes.md) · [CI runs](https://github.com/Haniesreb312/QuantScope/actions)
+[Architecture](https://github.com/Haniesreb312/QuantScope/blob/main/docs/architecture.md) · [Engineering notes](https://github.com/Haniesreb312/QuantScope/blob/main/docs/engineering-notes.md) · [CI runs](https://github.com/Haniesreb312/QuantScope/actions)
 
 </details>
 
-## More projects
+## Technical toolkit
 
-| Project | My contribution |
-| --- | --- |
-| [**ViennaTransitLab**](https://github.com/faresajeb/ViennaTransitLab) | On a two-person team, I built a pipeline for 10.7 million Wiener Linien timetable records across nine tables. Converting the data to Parquet cut storage from 864 MiB to 72 MiB. |
-| [**HealthAI**](https://github.com/Haniesreb312/AI--Powered-Symptom-Checker) | For my [bachelor’s thesis](https://hdl.handle.net/2437/404358), I combined Spring Boot, pgvector and a local language model to research symptom assessment using document retrieval. |
-| [**TerraScope**](https://github.com/Haniesreb312/TerraScope) | I built a React and TypeScript app for comparing countries through maps, economic indicators and multilingual summaries. |
-| [**WealthWise**](https://github.com/Haniesreb312/Financial-Advisor) | I worked with a team on a financial planning app for budgets, portfolios and retirement planning using React, Express and Supabase. |
-
-## Tools I use
-
-![Python, Java, TypeScript, R, FastAPI, Spring, React, PostgreSQL, Docker, Git and GitHub Actions](https://skillicons.dev/icons?i=python,java,ts,r,fastapi,spring,react,postgres,docker,git,githubactions&perline=11)
-
-**Data & ML**　SQL · pandas · NumPy · scikit-learn · PostGIS · Parquet  
-**Testing & visualization**　pytest · Vitest · Plotly · ggplot2
+| Area | Technologies |
+| :--- | :--- |
+| Data & analytics | Python, SQL, R, pandas, NumPy, scikit-learn, PostGIS, Parquet |
+| Backend | FastAPI, Spring Boot, Java, PostgreSQL, REST APIs |
+| Frontend | React, TypeScript, Plotly, Recharts |
+| Engineering | Docker, Git, GitHub Actions, pytest |
 
 ## Background
 
-**TU Wien** · MSc Data Science, in progress  
-**University of Debrecen** · BSc Computer Science Engineering, 4.53/5  
-**Languages** · English (C1) and Arabic (native)
+- **TU Wien** — MSc Data Science, in progress
+- **University of Debrecen** — BSc Computer Science Engineering, GPA 4.53/5
+- **Languages** — English (C1), Arabic (native)
 
-<details>
-<summary>GitHub activity</summary>
+## GitHub
 
-[![Hani’s contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=Haniesreb312&bg_color=081629&color=c6e2fb&line=54efe2&point=2896ed&hide_border=true&area=true)](https://github.com/Haniesreb312?tab=repositories)
-
-[Browse my repositories](https://github.com/Haniesreb312?tab=repositories)
-
-</details>
+[View repositories](https://github.com/Haniesreb312?tab=repositories) · [Contribution history](https://github.com/Haniesreb312)
